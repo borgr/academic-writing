@@ -1,0 +1,26 @@
+remote_theme: just-the-docs/just-the-docs
+heading_anchors: true
+title: "Ever Growing Academic Writing"
+description: >-
+  A practical, community-maintained guide to academic writing: from story, section, paragraph, and sentence craft to paper sections, figures, rebuttals, and LaTeX.
+url: https://borgr.github.io
+baseurl: /academic-writing
+author: Leshem Choshen
+lang: en
+search_enabled: true
+aux_links:
+  "Paper Sharpener (Claude Skill)":
+    - "https://github.com/borgr/paper-sharpener"
+  "Edit on GitHub":
+    - "https://github.com/borgr/academic-writing"
+aux_links_new_tab: true
+plugins:
+  - jekyll-remote-theme
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-redirect-from
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: https://borgr.github.io/portrait.jpg
