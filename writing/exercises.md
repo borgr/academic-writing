@@ -31,7 +31,7 @@ Also [parallelism]({{ '/writing/sentence/' | relative_url }}#when-there-is-paral
 
 We present MICALA, a dataset for editing factual knowledge
 
-Possibly “editing factual knowledge” can also be changed, depending on terminology and emphasis needed (on factual\knowledge or editing, which should appear last and which at all) e.g.:
+Possibly “editing factual knowledge” can also be changed, depending on terminology and emphasis needed (on factual/knowledge or editing, which should appear last and which at all) e.g.:
 
 We present MICALA, a dataset for knowledge editing
 
@@ -49,7 +49,7 @@ Instead: We analyze the speed of convergence and find that our method converges 
 
 #### We gather a quantification of the amount of words in every sentence.
 
-We quantify of the amount of words in every sentence.
+We quantify the amount of words in every sentence.
 
 Explanation: quantify is an action, and it is simpler for us to think of it as such when it is a [verb]({{ '/writing/sentence/' | relative_url }}#actions-are-more-understandable-as-verbs-and-concrete-nouns-as-nouns).
 
@@ -57,7 +57,7 @@ Explanation: quantify is an action, and it is simpler for us to think of it as s
 
 We collected/united existing human-model conversations datasets
 
-#### Principals: We want the plugin to be 'transparent' to the user. The user should be able to manage their data on their own, e.g., deleting unwanted conversations. The plugin must conform to established privacy standards. The plugin…
+#### Principles: We want the plugin to be 'transparent' to the user. The user should be able to manage their data on their own, e.g., deleting unwanted conversations. The plugin must conform to established privacy standards. The plugin…
 
 **The plugin should** be 'transparent' to the user.  
 The user should be able to manage their data on their own, e.g., deleting unwanted conversations.  

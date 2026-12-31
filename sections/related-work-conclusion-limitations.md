@@ -38,6 +38,8 @@ If you have ideas that you want to express, this may be the right place, at this
 
 ## Limitations (section or in text)
 
+Acknowledges constraints, uncertainties, or weaknesses in the work.
+
 #### Space should align with the problem’s importance
 
 When you dedicate a lot of text it implies that this is an important point. Sometimes, the explanation is convincing, but so long that it makes the reader convinced it is a crucial problem regardless.

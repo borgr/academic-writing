@@ -5,7 +5,7 @@ permalink: /latex/
 nav_order: 6
 ---
 
-# Latex
+# LaTeX
 
 ### Citations - `\citep` unless part of the sentence (`\citet`) and avoid `\cite`
 
@@ -17,9 +17,9 @@ In something like “`\citet{Choshen}` showed that” which will create “Chosh
 
 Cite with `\citep` when attributing but the author name should not be a part of the sentence. For example: This tips document was later shown to be the best in the world `\citep{Einst1991}`.
 
-#### `\cite` warning:, it is defined differently depending on the style used
+#### `\cite` warning: it is defined differently depending on the style used
 
-`\cite` is sometimes acting as `\citet` and sometimes `\citep`, be warned. This means for example that being rejected from ICML (2025) and submitting to ICLR (2025) would have made all citations in-sentence without parenthetical citation choshen (2025). 
+`\cite` is sometimes acting as `\citet` and sometimes `\citep`, be warned. This means for example that being rejected from ICML (2025) and submitting to ICLR (2025) would have made all citations in-sentence without parenthetical citation Choshen (2025). 
 
 #### Conferences often dictate the format, but you can still remove the ugly boxes
 

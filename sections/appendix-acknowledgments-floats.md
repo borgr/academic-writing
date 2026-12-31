@@ -8,7 +8,7 @@ parent: "Sections of a Paper"
 
 ## Appendix
 
-Acknowledges constraints, uncertainties, or weaknesses in the work.
+Holds supplementary details, proofs, and extra results that support the paper without crowding the main text.
 
 #### The place for too technical details and needs for reproduction
 
@@ -54,6 +54,6 @@ The latter is more easy to read, the first might be used if the table is too big
 
 ### Caption placing should be consistent and often dictated by the venue
 
-Also note that figure and table captions are sometimes dealt with differently (under the assumption that tables are read during the reading ([h] here in latex) and figures often stand by themselves more ([bt]) and might also be clearer without any caption.
+Also note that figure and table captions are sometimes dealt with differently (under the assumption that tables are read during the reading (`[h]` here in LaTeX) and figures often stand by themselves more (`[bt]`)) and might also be clearer without any caption.
 
 ### Every figure and table (and appendix) should be referred to from the text

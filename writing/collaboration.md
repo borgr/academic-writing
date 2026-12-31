@@ -16,4 +16,4 @@ When is it necessary to comment?
 
 When you don’t know the answer or how to fix the issue
 
-When the paper is in a close to ready
+When the paper is close to ready

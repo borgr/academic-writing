@@ -48,7 +48,7 @@ Crucial points should grab attention and be supported by direct evidence (when p
 
 #### Little speculation, this is not discussion.
 
-Yes, you can explain a bit of the impact of some result, but aim for a scientific report. I told you in advance what I want to do and why, now I just give you the finding. This also implies most findings are factual (x wins 80% of the times), not claims that are hedged and require proof. An explanationmay accompany those facts if useful (but it is still rarely an [unsupported claim]({{ '/writing/story/' | relative_url }}#every-claim-should-be-substantiated) or speculation)
+Yes, you can explain a bit of the impact of some result, but aim for a scientific report. I told you in advance what I want to do and why, now I just give you the finding. This also implies most findings are factual (x wins 80% of the times), not claims that are hedged and require proof. An explanation may accompany those facts if useful (but it is still rarely an [unsupported claim]({{ '/writing/story/' | relative_url }}#every-claim-should-be-substantiated) or speculation)
 
 ## Analysis
 

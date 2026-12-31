@@ -38,7 +38,7 @@ It contains more or less the same content at the same order, but with no special
 
 ##### Aim to start the first sentence with the topic
 
-Puts readers in the right context (is it Active Learning or Curriculum Learning). Important for the topic to be included in the first sentence, often even in the first words. Do not confuse mentioning the topic with a the topic being what the sentence says though. (Not, Evaluation is the main topic of this paper.)
+Puts readers in the right context (is it Active Learning or Curriculum Learning). Important for the topic to be included in the first sentence, often even in the first words. Do not confuse mentioning the topic with the topic being what the sentence says though. (Not, Evaluation is the main topic of this paper.)
 
 Examples: “Large Language models have” “Evaluation is often …”
 

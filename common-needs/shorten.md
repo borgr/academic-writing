@@ -8,7 +8,7 @@ parent: "Reviews, Shortening & Rebuttals"
 
 ## Shorten (general)
 
-#### Did you try [latex]({{ '/latex/' | relative_url }}#shorten-latex))?
+#### Did you try [LaTeX]({{ '/latex/' | relative_url }}#shorten-latex)?
 
 There are some simple tricks that might help.
 

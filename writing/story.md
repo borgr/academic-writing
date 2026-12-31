@@ -29,7 +29,7 @@ A paper is read as one person talking. But written by several people that write 
 - [ ] **One tense.** Past for what you did, present for what the paper does and for what is true. Read the first sentence of every section in a row and the drift is obvious.  
 - [ ] **One grammatical form for headings.** "Evaluating Transfer", "We Evaluate Transfer" and "Evaluation" in one table of contents. Read the contents on their own with the body hidden.
 
-The section you enjoyed writing is the one that breaks tone, usually the analysis or the discussion, since it came last and freely, and the rhetorical questions and the "interestingly" cluster there. It happens in reverse too, where a paper is bullish for eight pages and then confesses everything in [limitations]({{ '/sections/related-work-conclusion-limitations/' | relative_url }}#limitations-section-or-in-text)).
+The section you enjoyed writing is the one that breaks tone, usually the analysis or the discussion, since it came last and freely, and the rhetorical questions and the "interestingly" cluster there. It happens in reverse too, where a paper is bullish for eight pages and then confesses everything in [limitations]({{ '/sections/related-work-conclusion-limitations/' | relative_url }}#limitations-section-or-in-text).
 
 #### Reader's attention is your most valuable asset, use it well
 
@@ -39,25 +39,15 @@ This principle is the basis of many tips:
 
 * The things you care about should grab attention (be salient)
 
-* The things you want readers to remember should be clear early on (early abstract, early introduction, early in each sections, early in each paragraph).
+* The things you want readers to remember should be clear early on (early abstract, early introduction, early in each section, early in each paragraph).
 
 You can also think about it from a different perspective. A paper is not a regular story where surprise and process are appreciated, you want the memorable information to appear as early as possible and allow people to learn what they needed (some, just need the bottom lines).
 
 #### Find the opening by cutting
 
-The entry above asks for the memorable thing early in the abstract, the introduction, every section
+The entry above asks for the memorable thing early in the abstract, the introduction, every section and every paragraph. This is how you find it. Cross out sentences until you reach one you cannot do without, and that one is your opening.
 
-and every paragraph. This is how you find it. Cross out sentences until you reach one you cannot do
-
-without, and that one is your opening.
-
-The unit changes with the scale and the test does not. In a paragraph you cross out sentences, which
-
-catches the two spent clearing the throat. In an introduction you cross out paragraphs, which catches
-
-two openings written on different days, both fine alone. Keep the one that leads into the problem you
-
-actually solve, even when the other is prettier. In a paper you cross out findings, which is [Kill your darlings]({{ '/writing/story/' | relative_url }}#kill-your-darlings-cut-unless-serving-the-story).
+The unit changes with the scale and the test does not. In a paragraph you cross out sentences, which catches the two spent clearing the throat. In an introduction you cross out paragraphs, which catches two openings written on different days, both fine alone. Keep the one that leads into the problem you actually solve, even when the other is prettier. In a paper you cross out findings, which is [Kill your darlings]({{ '/writing/story/' | relative_url }}#kill-your-darlings-cut-unless-serving-the-story).
 
 #### What, how, why and then the crux
 
@@ -73,7 +63,7 @@ As an expert, you know more than anyone else. You’ve learnt many interesting t
 
 Beginners are just learning how to fill the page, where expert writers learn to cut down.
 
-This whole tip can also be seen as: **concentrate your tale** to a very specific line of thought, usually a single finding, supported by evidence. Everything should serve this tale, if it doesn’t, then why is it here. If the tale is not convincing, you are overclaiming. And if your findings do not give this bottom line, maybe your telling the wrong story and capturing the interest of the wrong people? (who would be disappointed by the findings).
+This whole tip can also be seen as: **concentrate your tale** to a very specific line of thought, usually a single finding, supported by evidence. Everything should serve this tale, if it doesn’t, then why is it here. If the tale is not convincing, you are overclaiming. And if your findings do not give this bottom line, maybe you’re telling the wrong story and capturing the interest of the wrong people? (who would be disappointed by the findings).
 
 Why?
 
@@ -81,7 +71,7 @@ Because the readers are there due to the previous parts calling them to read the
 Because it competes on [attention]({{ '/writing/story/' | relative_url }}#readers-attention-is-your-most-valuable-asset-use-it-well) with more relevant parts.  
 Because it makes for easy reading and is the way that people consume information, and you have a strong incentive to
 
-- #### Minor tips
+### Minor tips
 
 ##### Avoid repetitions
 
@@ -91,7 +81,7 @@ For example, an experiment should be mostly understood and the details (e.g. wha
 
 ##### The paper happens in the present
 
-Previous work, previous sections and previously ran experiments are in the past.
+Previous work, previous sections and previously run experiments are in the past.
 
 ##### When many examples could fit, pick the example that would return later
 

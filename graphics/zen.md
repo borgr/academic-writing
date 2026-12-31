@@ -8,8 +8,6 @@ parent: "Graphics & Captions"
 
 # Graphics Zen
 
-## Zen
-
 ### Visualizing has a reason, make it show
 
 You bothered visualizing your data, which means you wanted to convey **an idea**. Make this idea the first thing people see and understand. 
@@ -26,7 +24,7 @@ Maybe you have two quite similar figures and you think of combining them, sure. 
 
 ### Minimal is understandable
 
-Details takes the reader time, effort and attention, all of which they would be willing to dedicate to a certain degree before leaving. We therefore want to guide their every effort to focus on our priorities, whether that means spending more time for a deeper understanding or just a brief glimpse to convey what we wish them to remember.
+Details take the reader time, effort and attention, all of which they would be willing to dedicate to a certain degree before leaving. We therefore want to guide their every effort to focus on our priorities, whether that means spending more time for a deeper understanding or just a brief glimpse to convey what we wish them to remember.
 
 Minimal example:
 
@@ -48,10 +46,10 @@ Studies teach us that whether it is at a glimpse or after reading a paper deeply
 
 Look at all the fonts, they should all be boringly the same, the one that you change to be interesting should be the one you want people to pay attention to.
 
-Is the larger figure\font\square dedicated to the most important part?
+Is the larger figure/font/square dedicated to the most important part?
 
-Also, if too many things are salient the effect is over stimulation\excitement and no specific thing is memorable.
+Also, if too many things are salient the effect is over-stimulation/excitement and no specific thing is memorable.
 
 ### Imagine the path the ideal eye would make to get all the details
 
-One way to explain what is fast to grasp (in Video as well as stils) is by the amount of points the eye needs to attend to, how far they are, and how long is the overall path it traverses. From this, you can deduce tips like: [minimize the unnecessary details]({{ '/graphics/tips/' | relative_url }}#related-objects-should-be-close-to-each-other), [related objects should be close to each other]({{ '/graphics/tips/' | relative_url }}#related-objects-should-be-close-to-each-other)
+One way to explain what is fast to grasp (in video as well as stills) is by the amount of points the eye needs to attend to, how far they are, and how long is the overall path it traverses. From this, you can deduce tips like: [minimize the unnecessary details]({{ '/graphics/tips/' | relative_url }}#minimize-the-unnecessary-details), [related objects should be close to each other]({{ '/graphics/tips/' | relative_url }}#related-objects-should-be-close-to-each-other)

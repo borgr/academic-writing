@@ -22,9 +22,7 @@ Those can be either definitions and explanations that you will keep using, or te
 
 #### This is not a related work section, don’t just list prior art.
 
-If this section
-
-## Method (body of a paper proposing a method\dataset etc.)
+## Method (body of a paper proposing a method/dataset etc.)
 
 A description of what was developed or proposed, including how it works and why.
 

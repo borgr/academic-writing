@@ -95,10 +95,10 @@ Instead, the second sentence should be along the lines of, this makes the agent 
 
 #### Explicit is often better than implicit
 
-Using pronouns\coreferences (it, they, his) requires effort from the reader to resolve it and remember who we are talking about and to disambiguate. Similarly, quantifiers (many, different) often obscure rather than help. Try replacing such words with their specific names. 
+Using pronouns/coreferences (it, they, his) requires effort from the reader to resolve it and remember who we are talking about and to disambiguate. Similarly, quantifiers (many, different) often obscure rather than help. Try replacing such words with their specific names. 
 
 Examples:   
-such\given\many\various studies -> efficiency studies   
+such/given/many/various studies -> efficiency studies   
 He -> Dan  
 There are *different* methods to understand what knowledge they use to perform a given task through custom datasets and metrics -> *Interpretability and analysis* methods were devised to link internal knowledge to model outputs.  
 “Recent advancements in Language Models (LMs) have catalyzed the creation of multiple benchmarks designed to assess their general capabilities.” **their (whose? models? benchmarks?)**
@@ -111,7 +111,7 @@ However, over-use of it may be tedious. *Moreover, like before*, over-use in the
 
 #### Familiar concepts come first, surprises and new information come later
 
- to give a feeling of continuity, [reduce the mental load]({{ '/writing/sentence/' | relative_url }}#reduce-the-readers-mental-load) and surprise. When this new information is introduced, we already have all the context to understand it, and as it is new, we expect the next sentence to also talk about it (so we keep it in mind while reading the sentence if it doesn’t come). It alsoplays with [stress]({{ '/writing/sentence/' | relative_url }}#you-can-control-the-stress-the-emphasis) where the opening (topic) and ending (surprise) have the most attention, as they are close to a long pause and have little cognitive burden.
+ to give a feeling of continuity, [reduce the mental load]({{ '/writing/sentence/' | relative_url }}#reduce-the-readers-mental-load) and surprise. When this new information is introduced, we already have all the context to understand it, and as it is new, we expect the next sentence to also talk about it (so we keep it in mind while reading the sentence if it doesn’t come). It also plays with [stress]({{ '/writing/sentence/' | relative_url }}#you-can-control-the-stress-the-emphasis) where the opening (topic) and ending (surprise) have the most attention, as they are close to a long pause and have little cognitive burden.
 
 ##### When a sentence has nothing familiar to open with, suspect the argument
 
@@ -144,7 +144,7 @@ Judge a sentence against its neighbours. Two short ones in a row can tail off, s
 
 Which makes sentences that end with uninteresting words weaker. 
 
-You can also assume control; and signal the reader that thi spart is stressed (here the control). 
+You can also assume control; and signal the reader that this part is stressed (here the control). 
 
 You can also split the sentence and make a [short punchy one]({{ '/writing/paragraph/' | relative_url }}#short-statements-are-strong-especially-when-sentence-lengths-vary-which-makes-it-less-boring).
 
@@ -196,7 +196,7 @@ One can cut the sentence so the pause is where you want it to be.
 
 **Standard:** However, shaping group behavior is new to us and to the field
 
-**Controlled:** Stress:Shaping group behavior, however, is new to us and to the field
+**Controlled Stress:** Shaping group behavior, however, is new to us and to the field
 
 The colon is the most aggressive way to signal stress. It functions as a wall that stops the reader’s momentum, creates a high-tension pause, and then delivers the "payload."
 
@@ -224,7 +224,7 @@ An appositive (a noun phrase that renames another) allows you to pause the sente
 
 #### Reduce the reader’s mental load
 
-This is such a basic concept you can claim a lot of the other rules are just actionable ways to follow it. For example [be explicit]({{ '/writing/sentence/' | relative_url }}#explicit-is-often-better-than-implicit) or use [verbs as action]({{ '/writing/sentence/' | relative_url }}#actions-are-more-understandable-as-verbs-and-concrete-nouns-as-nouns)s.
+This is such a basic concept you can claim a lot of the other rules are just actionable ways to follow it. For example [be explicit]({{ '/writing/sentence/' | relative_url }}#explicit-is-often-better-than-implicit) or use [verbs as actions]({{ '/writing/sentence/' | relative_url }}#actions-are-more-understandable-as-verbs-and-concrete-nouns-as-nouns).
 
 ##### Shorten the distance between connected concepts
 

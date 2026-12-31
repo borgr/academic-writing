@@ -29,6 +29,6 @@ Also, examples often bring the message home much better. They are more **convinc
 Example:
 
 Running evaluation experiments is often costly, it requires countless datasets and inference per each of the models needed to be ranked as well as tuning the models to ensure fair comparisons.  
-*In fact, one model evaluation costs HELM 40K\$.*
+*In fact, one model evaluation costs HELM $40K.*
 
 … retrieving multiple experts for each query on the fly can be extremely slow over high-latency networks like the Internet. *For example, the adapter for the LLaMA-65B model is 3.2GB in size, which is comparable to the size of a full T5-Large model – 3GB.*

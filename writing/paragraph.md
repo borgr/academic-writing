@@ -10,7 +10,7 @@ parent: "Writing"
 
 #### Connect to the last statement
 
-Most paragraphs continue some idea from the last paragraph. A part of the idea this often repeats something that was said before (e.g., revisiting the same object mentioned before, but not with correference to be a standalone when skimming), has a connecting word (e.g. Regardless) or just continues the same idea (but does not really repeat anything). 
+Most paragraphs continue some idea from the last paragraph. A part of the idea this often repeats something that was said before (e.g., revisiting the same object mentioned before, but not with coreference to be a standalone when skimming), has a connecting word (e.g. Regardless) or just continues the same idea (but does not really repeat anything). 
 
 #### Start by stating the point of the paragraph
 
@@ -33,7 +33,7 @@ Some even suggest starting with the examples, before explaining, often speech wo
 
 ##### Better clear than overarching
 
-If you have many “or”s and “and”s or complicated structure, perhaps you are trying to encompass more than a single example. An example is there to explain something broader easily, it should hence be easy even if there are other (just as good) example. Avoid the temptation of adding more than one example into the same example..
+If you have many “or”s and “and”s or complicated structure, perhaps you are trying to encompass more than a single example. An example is there to explain something broader easily, it should hence be easy even if there are other (just as good) example. Avoid the temptation of adding more than one example into the same example.
 
 #### Short statements are strong. Especially when sentence lengths vary which makes it less boring.
 

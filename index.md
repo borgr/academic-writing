@@ -14,7 +14,7 @@ nav_order: 1
 
 It has tips related to specific [sections of an academic paper]({{ '/sections/' | relative_url }}), tips for [writing]({{ '/writing/' | relative_url }}) in different granularities (a good sentence, a good story etc.)
 
-An agentic skill is found in [here](https://github.com/borgr/paper-sharpener)
+An agentic skill is available in [Paper Sharpener](https://github.com/borgr/paper-sharpener).
 
 Lastly, it has tools beyond writing, such as [latex]({{ '/latex/' | relative_url }}), [rebuttal]({{ '/common-needs/rebuttal/' | relative_url }}) and [graphs]({{ '/graphics/' | relative_url }}).
 
@@ -32,4 +32,4 @@ I recommend at least understanding the general information on [every section]({{
 
 This would be hard to read end to end. Are you working on a graph? Maybe just look at the [graphics checklist]({{ '/graphics/tips/' | relative_url }}#checklist-for-graphs) and [read a little]({{ '/graphics/' | relative_url }}).
 
-Do you want to improve your [writing skills]({{ '/writing/' | relative_url }}), [LaTeX]({{ '/latex/' | relative_url }}) tricks, how to write a specific [section]({{ '/sections/' | relative_url }}), need specific [useful words]({{ '/writing/word-choice/' | relative_url }}#useful-words), how to write a [rebuttal]({{ '/common-needs/rebuttal/' | relative_url }})
+Do you want to improve your [writing skills]({{ '/writing/' | relative_url }}), [LaTeX]({{ '/latex/' | relative_url }}) tricks, how to write a specific [section]({{ '/sections/' | relative_url }}), need specific [useful words]({{ '/writing/word-choice/' | relative_url }}#useful-words), or how to write a [rebuttal]({{ '/common-needs/rebuttal/' | relative_url }})?

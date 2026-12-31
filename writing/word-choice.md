@@ -16,7 +16,7 @@ If you, like the author of this paper, have the tendency to believe in people it
 
 Make every word as easy to understand as possible and require as little background knowledge to read as possible, if a term is useful and not absolutely known, define it (often shortly in the intro if necessary or in the [background]({{ '/sections/background-and-method/' | relative_url }}#background)). Abbreviations often also seem less formal (e.g. “don’t”).
 
-Some accepted abbreviations are those that are considered a part of language and academic writing, specifically, e.g.,i.e., and c.f. (but not we’ve or it’s)
+Some accepted abbreviations are those that are considered a part of language and academic writing, specifically, e.g., i.e., and cf. (but not we’ve or it’s)
 
 Examples: 
 
@@ -77,7 +77,7 @@ Authors commonly repeat their word arsenal a lot. If you know you say a lot of �
 
 ##### However, repeatedly checking results as data is collected increases the chance of falsely detecting an effect that isn’t actually there, making the results more complex.
 
-However,repeatedly checking results as data is collected increases the chance of falsely detecting an effect that isn’t actually there, which **complicates** the above.
+However, repeatedly checking results as data is collected increases the chance of falsely detecting an effect that isn’t actually there, which **complicates** the above.
 
 However, repeatedly checking results as data is collected **complicates** the above as it increases the chance of falsely detecting an effect that isn’t actually there.
 
@@ -125,7 +125,7 @@ Exemplify - serves as an example
 
 Epitomized - served as the perfect example for, taken as a good test case for
 
-Permeate, pervade - a (problem) is spreading in x, 
+Permeate, pervade - a (problem) is spreading in x
 
 Advent - Arriving of an important X (method, behaviour etc.) “Before the advent of the railways”
 
@@ -139,7 +139,7 @@ Elucidate - explain something that is currently unclear
 
 Explicate - explain an idea with more details, more explicitly, break into parts and analyze
 
-Purport - appear or claim to be or do something, especially [falsely](https://www.google.com/search?sca_esv=7008f87381b9388d&sca_upv=1&rlz=1C5GCCM_en&sxsrf=ADLYWIIdSzqwqB3J4RO1TxvNu0-dvgjdGg:1717536892563&q=falsely&si=ACC90nwUEXg6u2vxy-araGkF9MAx8M9UJuWpZWrRNjKUSPRyuodysgbmdRPIUdvIki_E_hlPCMCe9Zso_zT4p7dlF_NFtgp3_kjvmEQRU0HBhQlz5nxu1zk%3D&expnd=1&sa=X&ved=2ahUKEwiBnvrC88KGAxVLF1kFHY0HCgoQyecJegQIOhAN); profess
+Purport - appear or claim to be or do something, especially falsely; profess
 
 Posit - State as truth, assume as a fact; put forward as a basis of argument
 

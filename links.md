@@ -5,27 +5,14 @@ permalink: /links/
 nav_order: 7
 ---
 
-# Links or Sources
+# Links & Sources
 
-Rebuttal specific in [here]({{ '/common-needs/rebuttal/' | relative_url }})
-
-The unparalleled book for writing: Style: Ten Lessons in Clarity and Grace [cheatsheet](https://thork.people.uic.edu/fair/StyleNotes.pdf)
-
-How to give presentations MIT  [https://www.youtube.com/watch?v=Unzc731iCUY](https://www.youtube.com/watch?v=Unzc731iCUY) 
-
-How to write great academic paper  Simon Peyton Jones
-
-[https://www.microsoft.com/en-us/research/academic-program/write-great-research-paper/](https://www.microsoft.com/en-us/research/academic-program/write-great-research-paper/) 
-
-Also how to give a talk
-
-[https://www.microsoft.com/en-us/research/academic-program/how-to-write-a-great-research-proposal/](https://www.microsoft.com/en-us/research/academic-program/how-to-write-a-great-research-proposal/)
-
-How to write rebuttals  
-[https://deviparikh.medium.com/how-we-write-rebuttals-dc84742fece1](https://deviparikh.medium.com/how-we-write-rebuttals-dc84742fece1) [https://maartensap.com/notes/rebuttals.html](https://maartensap.com/notes/rebuttals.html) 
-
-Why value comes before clarity, The Craft of Writing Effectively, Larry McEnerney [https://www.youtube.com/watch?v=vtIzMaLkCaM](https://www.youtube.com/watch?v=vtIzMaLkCaM)
-
-Topic and stress positions, The Science of Scientific Writing, Gopen and Swan [https://www.americanscientist.org/blog/the-long-view/the-science-of-scientific-writing](https://www.americanscientist.org/blog/the-long-view/the-science-of-scientific-writing)
-
-100 Ways to Improve Your Writing, by Gary Provost
+- **Rebuttal-specific resources:** see [Rebuttal sources]({{ '/common-needs/rebuttal/' | relative_url }}#sources).
+- ***Style: Ten Lessons in Clarity and Grace*** — the unparalleled book for writing ([cheatsheet PDF](https://thork.people.uic.edu/fair/StyleNotes.pdf)).
+- **How to Speak** — MIT lecture on giving presentations ([YouTube](https://www.youtube.com/watch?v=Unzc731iCUY)).
+- **How to Write a Great Research Paper** — Simon Peyton Jones ([Microsoft Research](https://www.microsoft.com/en-us/research/academic-program/write-great-research-paper/)).
+- **How to Write a Great Research Proposal** (and give a talk) — Simon Peyton Jones ([Microsoft Research](https://www.microsoft.com/en-us/research/academic-program/how-to-write-a-great-research-proposal/)).
+- **How to write rebuttals** — [Devi Parikh](https://deviparikh.medium.com/how-we-write-rebuttals-dc84742fece1) and [Maarten Sap](https://maartensap.com/notes/rebuttals.html).
+- **The Craft of Writing Effectively** (why value comes before clarity) — Larry McEnerney ([YouTube](https://www.youtube.com/watch?v=vtIzMaLkCaM)).
+- **The Science of Scientific Writing** (topic and stress positions) — George Gopen and Judith Swan ([American Scientist](https://www.americanscientist.org/blog/the-long-view/the-science-of-scientific-writing)).
+- ***100 Ways to Improve Your Writing*** — Gary Provost.
