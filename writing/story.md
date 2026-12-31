@@ -8,11 +8,7 @@ parent: "Writing"
 
 ## Story level
 
-Clarity is a means, not a goal — the value of a text is what it changes for its readers, and a paragraph that is perfectly clear but changes nothing is a clear waste of their time.
-
-#### Readers scan for tension, not for addition
-
-Writers reach for “and”, “furthermore” and “moreover”. Readers of an argument look for “but”, “however”, “although”, “nonetheless”, “inconsistent” and “anomaly”, usually beside a marker of what is believed (“widely”, “commonly reported”, “accepted”). When a paragraph feels flat, check whether an “and” should have been a “but”.
+Once you know what [value]({{ '/writing/value/' | relative_url }}) your paper delivers, organize the entire paper around one coherent narrative.
 
 #### Take the reader on a journey of understanding, not the journey you made
 
@@ -69,7 +65,7 @@ Why?
 
 Because the readers are there due to the previous parts calling them to read the paper (e.g. title) and the audience of something else is likely just not that audience.  
 Because it competes on [attention]({{ '/writing/story/' | relative_url }}#readers-attention-is-your-most-valuable-asset-use-it-well) with more relevant parts.  
-Because it makes for easy reading and is the way that people consume information, and you have a strong incentive to
+Because it makes for easy reading and is the way that people consume information.
 
 ### Minor tips
 
@@ -100,7 +96,12 @@ In most venues (possibly unlike Science and Nature, blog, or newspaper and such 
 
 ##### These failures, frequently dismissed as minor, carry rich information about model limitations.
 
-Need a citation, even this small example, is a claim “frequently dismissed”. Prove to the reader so they can judge for themselves or dig deeper into the claim. 
+<details markdown="1">
+<summary>Show critique</summary>
+
+Needs a citation — even this small example makes a claim (“frequently dismissed”). Prove it to the reader so they can judge for themselves or dig deeper into the claim.
+
+</details>
 
 #### A paper should support all depths of reading
 

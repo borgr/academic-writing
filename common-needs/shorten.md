@@ -29,6 +29,6 @@ As in the shortening of sentences, often, getting rid of sidenotes, experiments 
 
 #### Consider all the non-text objects
 
-Footnotes have a small font, but take up space due to 
+Footnotes have a small font, but take up space due to the separator line and vertical padding around them (a single short footnote on a page often costs 2–3 lines, so inlining it saves space).
 
 Tables might use a smaller font, might be wrapped (in a one-column format)
